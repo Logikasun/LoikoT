@@ -1,0 +1,263 @@
+  body {
+      font-family: "Gill Sans";
+      background: #032dff;
+      background: radial-gradient(circle, rgba(3, 45, 255, 1) 0%, rgba(88, 19, 120, 1) 50%, rgba(232, 16, 200, 1) 100%);
+      color: white;
+      margin: 0px;
+      font-size: 24px;
+      padding-top: 90px;
+  }
+
+
+  nav {
+      position: fixed;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      background-color: rgba(88, 19, 120, 1);
+      padding: 20px;
+      align-items: center;
+      width: 100%;
+      top: 0;
+      height: 70px;
+      z-index: 1;
+      font-family: cursive;
+
+  }
+
+  .nav-link {
+      text-decoration: none;
+      background-color: rgba(232, 16, 200, 1);
+      color: #4C2B00;
+      padding: 10px 20px;
+      margin-right: 20px;
+      border-radius: 35px;
+      border: 10px solid rgba(232, 16, 200, 1);
+      font-family: cursive;
+  }
+
+  nav a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 10px #fff;
+  }
+
+  nav a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background: #fff;
+      transition: 0.3s;
+  }
+
+  nav a:hover::after {
+      width: 100%;
+      left: 0;
+  }
+
+  h1 {
+      text-align: center;
+  }
+
+  .spec {
+      background-color: rgba(88, 19, 120, 1);
+      color: white;
+
+  }
+
+  h3 {
+      background-color: #032dff72;
+      padding: 15px;
+      font-family: cursive;
+  }
+
+  footer {
+      background-color: rgba(88, 19, 120, 1);
+      width: 100%;
+      height: 70px;
+      z-index: 1;
+      font-family: cursive;
+      padding: 20px;
+
+  }
+
+  .NATSU {
+      width: 70%;
+      background-color: #FAEDEB;
+      color: #DE9B85;
+  }
+
+  p {
+      color: #00000094;
+  }
+
+  section {
+      display: flex;
+  }
+
+  .right {
+      background-color: #DE9B85;
+
+      width: 30%;
+  }
+
+  .right img {
+      position: relative;
+      width: 500px;
+      left: -200px;
+      top: 50px;
+      box-shadow: #4C2B00;
+  }
+
+  .LUCY1 {
+      background-color: #DEA385;
+      width: 30%;
+
+  }
+
+  .LUCY {
+      width: 70%;
+      background-color: #FAEDEB;
+      color: #DEA385;
+  }
+
+  .LUCY1 img {
+      position: relative;
+      width: 500px;
+      left: -100px;
+      top: 50px;
+  }
+
+  .LUCY img {
+      width: 380px;
+      text-align: center;
+  }
+
+
+  .GRAY {
+      width: 70%;
+      background-color: #FAEDEB;
+      color: #75A2B8;
+  }
+
+  .GRAY1 {
+      background-color: #75A2B8;
+      width: 30%;
+      color: #75A2B8;
+  }
+
+  .GRAY1 img {
+      position: relative;
+      width: 650px;
+      left: -200px;
+      top: 50px;
+  }
+
+  .GRAY img {
+      width: 450px;
+      text-align: center;
+  }
+
+
+  .ERZA {
+      width: 70%;
+      background-color: #FAEDEB;
+
+      color: #991C1C;
+  }
+
+  .ERZA1 {
+      background-color: #991C1C;
+      width: 30%;
+      color: #991C1C;
+  }
+
+  .ERZA1 img {
+      position: relative;
+      width: 650px;
+      left: -180px;
+      top: 50px;
+  }
+
+  .ERZA img {
+      width: 450px;
+      text-align: center;
+  }
+
+  .WENDY1 {
+      background-color: #B171BC;
+      width: 30%;
+
+  }
+
+  .WENDY {
+      width: 70%;
+      background-color: #FAEDEB;
+      color: #B171BC;
+  }
+
+  .WENDY1 img {
+      position: relative;
+      width: 500px;
+      left: -100px;
+      top: 50px;
+  }
+
+  .WENDY img {
+      width: 340px;
+      text-align: center;
+  }
+
+  .JUVIA1 {
+      background-color: #32898F;
+      width: 30%;
+
+  }
+
+  .JUVIA {
+      width: 70%;
+      background-color: #FAEDEB;
+      color: #32898F;
+  }
+
+  .JUVIA1 img {
+      position: relative;
+      width: 400px;
+      left: -100px;
+      top: 50px;
+  }
+
+  .JUVIA img {
+      width: 380px;
+      text-align: center;
+  }
+
+  section {
+      margin: 20px;
+  }
+
+  .HAPPY1 {
+      background-color: #276CF5;
+      width: 30%;
+
+  }
+
+  .HAPPY {
+      width: 70%;
+      background-color: #FAEDEB;
+      color: #276CF5;
+  }
+
+  .HAPPY1 img {
+      position: relative;
+      width: 500px;
+      left: -100px;
+      top: 50px;
+  }
+
+  .HAPPY img {
+      width: 300px;
+      text-align: center;
+  }
